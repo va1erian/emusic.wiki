@@ -1,7 +1,7 @@
 # Android server-only client — exploratory plan
 
 > **Status:** exploration / RFC. Nothing here is implemented yet.
-> **Scope:** a phone app that plays an [`emusic-server`](server) library over the
+> **Scope:** a phone app that plays an [`emusic-server`](https://github.com/va1erian/emusic/blob/main/docs/server.md) library over the
 > network, including the uncommon formats (SID, tracker modules, MIDI), without
 > ever scanning local files. The desktop core stays as-is.
 
@@ -36,7 +36,7 @@ MP3/FLAC/OGG.
 
 The current server deliberately ships specialized files **raw** so the desktop
 client renders them with its native engines, preserving subtune selection,
-soundfont choice and channel inspection (`docs/server-design.md` §4.2). Android
+soundfont choice and channel inspection ([`docs/server-design.md`](https://github.com/va1erian/emusic/blob/main/docs/server-design.md) §4.2). Android
 breaks that assumption: it has no SID emulator, no tracker engine, and only a
 bare-bones EAS MIDI synth.
 
@@ -143,8 +143,8 @@ Standard audio (FLAC/MP3/AAC/OGG/Opus/WAV) keeps using the existing raw
 6. **Docker/deploy.** `deploy/Dockerfile` builder already has `cmake` + a C
    toolchain; add `g++` for libopenmpt and ensure the runtime image carries
    any libopenmpt shared objects (or build it statically).
-7. **Docs.** New section in [server](server) and a design note next to
-   `docs/server-design.md`.
+7. **Docs.** New section in [server](https://github.com/va1erian/emusic/blob/main/docs/server.md) and a design note next to
+   [`docs/server-design.md`](https://github.com/va1erian/emusic/blob/main/docs/server-design.md).
 
 > **cRSID caveat.** GCC nested functions compile into *trampolines on the
 > stack*, which need an executable stack. On Linux this generally works, but
