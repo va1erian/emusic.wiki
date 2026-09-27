@@ -9,6 +9,8 @@ with a native Win32 UI (audio via BASS), plus its homelab companion
 - [Android server-only client — exploratory plan](Android-Server-Client) —
   streaming a homelab library to a phone, including SID, tracker modules and
   MIDI.
+- [Android client — implementation plan](Android-Client-Plan) — the committed
+  scope, decisions and phases for the phone client.
 - [Declarative Forms (RON)](Declarative-Forms) — describing emusic's forms as
   RON documents built on the portable `xui-core` widget layer.
 - [macOS Port](macOS-Port) — bringing emusic to macOS from the same codebase via
