@@ -15,6 +15,8 @@ with a native Win32 UI (audio via BASS), plus its homelab companion
   RON documents built on the portable `xui-core` widget layer.
 - [macOS Port](macOS-Port) — bringing emusic to macOS from the same codebase via
   the `xui-canvas` backend.
+- [Gapless playback](Gapless-Playback-Plan) — investigation and phased plan for
+  removing the silence between consecutive tracks.
 
 ## In-repo docs (canonical)
 
